@@ -28,11 +28,11 @@ A personal collection of unusual things
 |`leveldb-cli`|`1.5.4`|A command-line interface for LevelDB|https://github.com/cions/leveldb-cli|
 |`molecule`|`1.3.3`|Matrix call widget with system audio sharing|https://github.com/42LoCo42/molecule|
 |`my-fastfetch`|`2.71.0`|fastfetch with only the modules I need|https://github.com/fastfetch-cli/fastfetch|
-|`my-gomuks-web`|`26.10`|Matrix client written in Go|https://github.com/tulir/gomuks|
+|`my-gomuks-web`|`26.11.1`|Matrix client written in Go|https://github.com/tulir/gomuks|
 |`my-hydroxide`|`0.2.32`|Third-party, open-source ProtonMail bridge|https://github.com/emersion/hydroxide|
 |`my-hypr-plugins`|`0.56.2`|All the Hyprland plugins I use|n/a|
 |`my-prettypst`|`2.0.0`|Formatter for Typst|https://github.com/antonWetzel/prettypst|
-|`my-tuigreet`|`0.11.1`|Graphical console greeter for greetd|https://github.com/tuigreet/tuigreet|
+|`my-tuigreet`|`0.11.2`|Graphical console greeter for greetd|https://github.com/tuigreet/tuigreet|
 |`my-zoxide`|`0.10.0-unstable-2026-10-03`|Fast cd command that learns your habits|https://github.com/ajeetdsouza/zoxide|
 |`neo4j_4`|`4.4.46`|Neo4j 4.4 LTS|https://neo4j.com|
 |`nomm`|`5.6.0`|A Mod Manager for the Game Nuclear Option|https://github.com/Combat787/NOMM|
