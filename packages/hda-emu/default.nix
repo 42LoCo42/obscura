@@ -1,4 +1,9 @@
-pkgs: pkgs.stdenv.mkDerivation (drv: {
+pkgs:
+let
+  pin = pkgs.multiverse.at (pkgs.multiverse.revOf "linux" "6.18.64");
+  inherit (pin) linux;
+in
+pkgs.stdenv.mkDerivation (drv: {
   pname = "hda-emu";
   version = "0.2.6-unstable-2026-06-04";
 
@@ -15,7 +20,7 @@ pkgs: pkgs.stdenv.mkDerivation (drv: {
   ];
 
   configureFlags = [
-    "--with-kerneldir=linux-${pkgs.linux.version}"
+    "--with-kerneldir=linux-${linux.version}"
   ];
 
   postPatch = ''
@@ -36,7 +41,7 @@ pkgs: pkgs.stdenv.mkDerivation (drv: {
     sed -i '1i#include "types.h"' hda-{emu,log}.c
 
     echo 'Unpacking kernel...'
-    tar xf ${pkgs.linux.src}
+    tar xf ${linux.src}
   '';
 
   enableParallelBuilding = true;
