@@ -5,7 +5,7 @@ A personal collection of unusual things
   * substituter: `https://attic.eleonora.gay/default`
   * public key:  `default:3FYh8sZV8gWa7Jc5jlP7gZFK7pt3kaHRiV70ySaQ42g=`
 
-## 41 Packages
+## 42 Packages
 
 | Name | Version | Description | Homepage |
 |------|---------|-------------|----------|
@@ -39,6 +39,7 @@ A personal collection of unusual things
 |`pinlist`|`1.2.0`|Super simple text/link pinlist tool|https://github.com/42LoCo42/pinlist|
 |`pipewire-screenaudio`|`0.4.2`|Extension to passthrough pipewire audio to WebRTC Screenshare|https://github.com/IceDBorn/pipewire-screenaudio|
 |`pug`|`3.0.1`|Pug 3 CLI interface|https://github.com/tokilabs/pug3-cli|
+|`raddbg`|`0.9.29-unstable-2026-11-04`|A native, user-mode, multi-process, graphical debugger|https://github.com/EpicGames/raddebugger|
 |`rom-parser`|`0-unstable-2017-03-31`|Parse & change GPU VBIOS files|https://github.com/awilliam/rom-parser|
 |`sae_pk_gen`|`0-unstable-2022-07-17`|SAE-PK key generator|https://github.com/vanhoefm/hostap-wpa3|
 |`sillysecrets`|`2.2.0`|The silliest secret manager! :3|https://github.com/42LoCo42/sillysecrets|
