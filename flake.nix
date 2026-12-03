@@ -2,7 +2,7 @@
   description = "A personal collection of unusual things";
 
   inputs = {
-    nixpkgs.url = "github:nixos/nixpkgs/nixpkgs-unstable";
+    nixpkgs.url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst";
     multiverse.url = "github:fzakaria/nixpkgs-multiverse";
   };
 
@@ -16,7 +16,6 @@
         flip
         foldl'
         getExe
-        infuse
         isFunction
         join
         length
@@ -30,7 +29,6 @@
         readFile
         recursiveUpdate
         replaceStrings
-        singleton
         substring
         toJSON
         unsafeDiscardStringContext
