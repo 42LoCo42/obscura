@@ -15,7 +15,6 @@
         filterAttrs
         flip
         foldl'
-        genAttrs
         getExe
         infuse
         isFunction
@@ -163,18 +162,6 @@
           (import ./packages/lanzaboote/source.nix)
           "/nix/modules/lanzaboote.nix"
         ];
-      };
-
-      homeModules = {
-        direnv-instant = { pkgs, ... }: {
-          imports = singleton (join "" [
-            (import ./packages/direnv-instant/source.nix)
-            "/home.nix"
-          ]);
-
-          programs.direnv-instant.package =
-            allPackages.packages.${pkgs.stdenv.system}.direnv-instant;
-        };
       };
 
       templates = let dir = ./templates; in pipe dir [
