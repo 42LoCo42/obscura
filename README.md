@@ -41,7 +41,7 @@ A personal collection of unusual things
 |`raddbg`|`0.9.29-unstable-2026-11-04`|A native, user-mode, multi-process, graphical debugger|https://github.com/EpicGames/raddebugger|
 |`rom-parser`|`0-unstable-2017-03-31`|Parse & change GPU VBIOS files|https://github.com/awilliam/rom-parser|
 |`sae_pk_gen`|`0-unstable-2022-07-17`|SAE-PK key generator|https://github.com/vanhoefm/hostap-wpa3|
-|`sillysecrets`|`2.2.0`|The silliest secret manager! :3|https://github.com/42LoCo42/sillysecrets|
+|`sillysecrets`|`3.0.0`|The silliest secret manager! :3|https://github.com/42LoCo42/sillysecrets|
 |`socket-activate`|`0.1.3`|Socket-activate any service that doesn't support systemd's socket activation|https://github.com/mupuf/socket-activate|
 |`solo1-cli`|`0.1.1`|Python tool and library for SoloKeys Solo 1|https://github.com/solokeys/solo1-cli|
 |`statsite`|`0.8.0-unstable-2019-10-22`|C implementation of statsd|https://github.com/statsite/statsite|
