@@ -26,7 +26,7 @@ pkgs: pkgs.stdenv.mkDerivation (drv: {
       sed -Ei 's|(CFLAGS *=)|\1 ${nowarn} |' gcc/makefile
     '';
 
-  buildInputs = with pkgs; [ libz ];
+  buildInputs = with pkgs; [ zlib ];
 
   enableParallelBuilding = true;
 
