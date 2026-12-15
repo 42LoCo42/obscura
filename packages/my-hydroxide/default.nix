@@ -1,11 +1,9 @@
-# TODO https://github.com/emersion/hydroxide/pull/138
 pkgs: pkgs.infuse pkgs.hydroxide {
   __output = {
     patches.__append = [
-      ./captcha.patch
-      ./pagesize.patch
+      ./pagesize.patch # TODO https://codeberg.org/emersion/hydroxide/pulls/138
     ];
 
-    vendorHash.__assign = "sha256-rqeQCsQLbsa90YyZfjVoYFaJRCJXXMsAW8Qm9yYjbFE=";
+    vendorHash.__assign = "sha256-+V91fEnC2U3fvuW6EJPn18FRXOLTnUQLDNllBxFf//M=";
   };
 }
