@@ -1,13 +1,13 @@
 pkgs:
 let
   pname = "grimmory";
-  version = "3.6.0";
+  version = "3.7.0";
 
   src = pkgs.fetchFromGitHub {
     owner = "grimmory-tools";
     repo = pname;
     tag = "v${version}";
-    hash = "sha256-Cx1R7JZjEwzAQ99Xf5WvcQXALwOtaYX/DRvC2Q/HbjI=";
+    hash = "sha256-WYB/loCWch0sR8G6MkqD0QG2taz6o7r7D0S7QH6MnPA=";
   };
 
   pnpm = pkgs.pnpm_11;
@@ -30,7 +30,7 @@ let
     pnpmDeps = pkgs.fetchPnpmDeps {
       inherit (drv) pname src version;
       fetcherVersion = 5;
-      hash = "sha256-a/KCdzbYl9IFeu8vmel5uwkIGP+Viz30e6fjM+/lSkA=";
+      hash = "sha256-ADXi/0yxgCb5zziBtA23qX8VfZuirKRIv4jkJiEjEHI=";
     };
 
     configurePhase = ''
