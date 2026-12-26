@@ -3,6 +3,7 @@ let
   inherit (pkgs.lib) makeLibraryPath;
 
   gradle = pkgs.gradle_9;
+  jdk = pkgs.jetbrains.jdk-no-jcef;
 
   ldpath = makeLibraryPath (with pkgs; [
     libGL
@@ -26,10 +27,22 @@ pkgs.stdenv.mkDerivation (drv: {
     hash = "sha256-I1aa6WiJbcxYreHfmYahAW2Xx72JOXaVJ76g8QjISTM=";
   };
 
+  patchPhase = ''
+    sed -i composeApp/build.gradle.kts \
+      -e '/languageVersion.set(JavaLanguageVersion.of(25))/d' \
+      -e '/vendor.set(JvmVendorSpec.JETBRAINS)/d'
+  '';
+
   nativeBuildInputs = with pkgs; [
     gradle
-    jetbrains.jdk-no-jcef
+    jdk
     makeBinaryWrapper
+  ];
+
+  gradleFlags = [
+    "-Dorg.gradle.java.home=${jdk}"
+    "-Porg.gradle.java.installations.auto-detect=false"
+    "-Porg.gradle.java.installations.auto-download=false"
   ];
 
   gradleBuildTask = "createReleaseDistributable";
