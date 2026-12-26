@@ -27,7 +27,7 @@ A personal collection of unusual things
 |`leveldb-cli`|`1.5.4`|A command-line interface for LevelDB|https://github.com/cions/leveldb-cli|
 |`molecule`|`1.3.3`|Matrix call widget with system audio sharing|https://github.com/42LoCo42/molecule|
 |`my-fastfetch`|`2.72.0`|fastfetch with only the modules I need|https://github.com/fastfetch-cli/fastfetch|
-|`my-gomuks-web`|`26.11.1`|Matrix client written in Go|https://github.com/tulir/gomuks|
+|`my-gomuks-web`|`26.12`|Matrix client written in Go|https://github.com/tulir/gomuks|
 |`my-hydroxide`|`0.2.33`|Third-party, open-source ProtonMail bridge|https://codeberg.org/emersion/hydroxide|
 |`my-hypr-plugins`|`0.56.2`|All the Hyprland plugins I use|n/a|
 |`my-prettypst`|`2.0.0`|Formatter for Typst|https://github.com/antonWetzel/prettypst|
