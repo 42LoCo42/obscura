@@ -1,4 +1,4 @@
-# obscura [![Build all outputs](https://github.com/42LoCo42/obscura/actions/workflows/build.yml/badge.svg)](https://github.com/42LoCo42/obscura/actions/workflows/build.yml)
+# obscura [![Build all outputs](https://github.com/42LoCo42/obscura/actions/workflows/build.yaml/badge.svg)](https://github.com/42LoCo42/obscura/actions/workflows/build.yaml)
 A personal collection of unusual things
 
 ## Enable binary cache
