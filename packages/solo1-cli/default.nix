@@ -1,27 +1,47 @@
 pkgs:
-let py = pkgs.python3.pkgs; in
-pkgs.infuse py.solo-python
-{
-  __input = {
-    ecdsa.__output = {
-      meta.knownVulnerabilities.__assign = [ ];
-    };
+let
+  py = pkgs.python3.pkgs;
 
-    fido2.__python = {
-      version.__assign = "0.9.3";
+  ecdsa' = pkgs.infuse py.ecdsa {
+    __output.meta.knownVulnerabilities.__assign = [ ];
+  };
+in
+py.buildPythonApplication (drv: {
+  pname = "solo1-cli";
+  version = "0.1.1";
 
-      src.__output.hash.__assign = "sha256-tF6JphCc/Lfxu1E3dqotZAjpXEgi+DolORi5RAg0Zuw=";
-
-      build-system.__assign = with py; [ setuptools ];
-      dependencies.__assign = with py; [ cryptography six ];
-
-      dontUsePytestCheck.__assign = true;
-    };
+  src = pkgs.fetchFromGitHub {
+    owner = "solokeys";
+    repo = drv.pname;
+    tag = drv.version;
+    hash = "sha256-XVPYr7JwxeZfZ68+vQ7a7MNiAfJ2bvMbM3R1ryVJ+OU=";
   };
 
-  __python = {
-    dontCheckPythonMetadata.__assign = true;
+  patches = [
+    ./setuptools.patch
+    ./update-fido2.patch
+  ];
 
-    meta.mainProgram.__assign = "solo";
+  pyproject = true;
+
+  build-system = with py; [
+    setuptools
+  ];
+
+  dependencies = with py; [
+    click
+    cryptography
+    ecdsa'
+    fido2
+    intelhex
+    pyserial
+    pyusb
+    requests
+  ];
+
+  meta = {
+    description = "Solo 1 library and CLI in Python";
+    homepage = "https://github.com/solokeys/solo1-cli";
+    mainProgram = "solo";
   };
-}
+})
