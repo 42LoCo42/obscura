@@ -2,11 +2,11 @@
   "nodes": {
     "multiverse": {
       "locked": {
-        "lastModified": 1798223732,
-        "narHash": "sha256-8UYHLDzfqVEJOHIabhyc3uogPWJyYJRstM+731gp9eo=",
+        "lastModified": 1798386882,
+        "narHash": "sha256-trNCjHJeLqbkOPYIt8XCPU6MWOEjsvU0fjj6cVBmXFM=",
         "owner": "fzakaria",
         "repo": "nixpkgs-multiverse",
-        "rev": "76f03672978c3c72a999beccdb9eec58f193b871",
+        "rev": "7fb692e2110f6d78b4352cd54eb09ae1144736db",
         "type": "github"
       },
       "original": {
@@ -17,11 +17,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1798133650,
-        "narHash": "sha256-ejmD5mC0S2N2E7mJDaY4AW9CZSJ1CThjysHPc/swVrg=",
-        "rev": "cdaea047fcab9e534ffff5011e32872ec500665d",
+        "lastModified": 1798271609,
+        "narHash": "sha256-ImXzMF0uU8QIoXfKlrcpfTsa22ICVBPxGHyh2TgRhAQ=",
+        "rev": "08188e72276848880a783b2a36619fe3766f3173",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1151249.cdaea047fcab/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1152056.08188e722768/nixexprs.tar.zst"
       },
       "original": {
         "type": "tarball",
