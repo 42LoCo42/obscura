@@ -15,7 +15,7 @@
     "lanzaboote": "bn4nc2qmy9qwncq0bbgkjrn8570d8y8m",
     "leveldb-cli": "yiafyn7ax3ay8b2g36wzm83cy33sdi70",
     "molecule": "zifgf74rsrs1zkc983gzxykqhb4rkysh",
-    "my-fastfetch": "8prja9bnl485zwkvcacilq3ah36q1vnh",
+    "my-fastfetch": "kyj6c47c37xzab48r01l4jywdrdjxv05",
     "my-gomuks-web": "vzvdwdmn9zkidwsq8csv7f7kk47n7y8q",
     "my-hydroxide": "m1i9dhhla2ndhyfq8395nbz4mz0sxfqs",
     "my-hypr-plugins": "4bcqvf2x8yhbxymvqnqrwikff6lrwl96",
@@ -34,7 +34,7 @@
     "vencloud": "zsj9snscc3x5n0r7krx80v4zn8wi6wwa",
     "waybar-weather": "3vqwlghywrs5bydrmbsvzpzldqwrrp78",
     "wgslender": "f8ajrvbgba2hxsvcqix122hmb5bpird5",
-    "zfullfs": "9s0dsf8cpv32hlpfkbmyqipd5x5446g2",
+    "zfullfs": "9hpkw188vp1gsqfn74qkcqc21k2p1jp4",
     "zxing-cpp-tools": "aq3c0d1y6418mx8mxh7lhm2cdjw3mri7"
   },
   "x86_64-linux": {
@@ -55,7 +55,7 @@
     "lanzaboote": "6r0h3i95hci0q2qgx3zbg1jhcps9k5z0",
     "leveldb-cli": "03ll2da8266h2h1baswybjv915sdci6d",
     "molecule": "dri0p0yqkhgfvinm4k6jy7pmxp1xp2b3",
-    "my-fastfetch": "s4ad54mrn6w9nph5sy01lr1lad45d9w4",
+    "my-fastfetch": "72p4xv3pnkysqz3bjxbnxm5zpgwcqcya",
     "my-gomuks-web": "436y7zi4piniy4ln0yv5f3yrg7mcz320",
     "my-hydroxide": "7nbawbgyrj36wljq63fr43m63q7nyqag",
     "my-hypr-plugins": "kfl1v9cprncpr15fk5rjpwilc3x4zmgb",
@@ -76,7 +76,7 @@
     "vencloud": "mbr4pz8zh7fkkn9p78gbxzskixb1k5p0",
     "waybar-weather": "angkcxry39qzv8m6hwz0dn0f8lli1168",
     "wgslender": "2qg1xp7bzwv0wa6m1d1cjzc8nfbz9zsa",
-    "zfullfs": "h9w1lwp6q921qwnpz3wxqjly5vpdl0dj",
+    "zfullfs": "1rlywww7aybjfdvmi0r6k6l4rkhrxvw5",
     "zxing-cpp-tools": "bf4vaxq4anba42q6c6h6s0yidrc97m2b"
   }
 }
