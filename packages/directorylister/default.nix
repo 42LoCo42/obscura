@@ -1,12 +1,12 @@
 pkgs: pkgs.php.buildComposerProject2 (drv: {
   pname = "directorylister";
-  version = "5.7.0";
+  version = "5.8.4";
 
   src = pkgs.fetchFromGitHub {
     owner = drv.pname;
     repo = drv.pname;
     tag = drv.version;
-    hash = "sha256-QDO3ozwkUCvmCtffYZv2L7rATljFX/Xwo2pE+Xuy69s=";
+    hash = "sha256-gcaMJtWGsYtnUBWX9jvf0AuEvX93mmr/7qtpP8YXN4g=";
   };
 
   prePatch = ''
@@ -21,10 +21,10 @@ pkgs: pkgs.php.buildComposerProject2 (drv: {
 
   npmDeps = pkgs.fetchNpmDeps {
     inherit (drv) pname src version;
-    hash = "sha256-d7+iDiUuP5kRDWKAFEgtex1At5MGAUF1cP8nJleZSoc=";
+    hash = "sha256-fMSR+cibuzmcfesDWs/RnuULJisPE1eqz+TrIxZBlAk=";
   };
 
-  vendorHash = "sha256-X85hzkZ/LtQKJ3Tw3WcYZLxe8QPLDLKBSMY7/8Sq93s=";
+  vendorHash = "sha256-lnkQE+F5U6wPr+JpWCGSLAVVcLPD/tl9cayhpARuKqw=";
 
   buildPhase = ''
     setComposerEnvVariables
