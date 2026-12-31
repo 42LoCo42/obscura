@@ -13,7 +13,7 @@ pkgs: pkgs.buildGo126Module (drv: {
   strictDeps = true;
 
   subPackages = [ "cmd/${drv.pname}" ];
-  ldflags = [ "-s" "-w" ];
+  ldflags = [ "-s" ];
   vendorHash = "sha256-QdT0vKnCO+7DezbH8NUgPV18p6zmIMmLkK2XGWL8+3o=";
 
   meta = {

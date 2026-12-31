@@ -16,7 +16,7 @@ pkgs: pkgs.buildGoModule rec {
   __structuredAttrs = true;
   strictDeps = true;
 
-  ldflags = [ "-s" "-w" ];
+  ldflags = [ "-s" ];
   vendorHash = "sha256-F8l9taDrG4UBr/V7peSxiP5hvbCA58jcBAZkdgDh0A4=";
 
   postInstall = ''

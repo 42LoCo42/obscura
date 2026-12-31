@@ -20,7 +20,7 @@ pkgs: pkgs.buildGoModule rec {
     ./0002-make-connection-attempt-delay-configurable.patch
   ];
 
-  ldflags = [ "-s" "-w" ];
+  ldflags = [ "-s" ];
   vendorHash = "sha256-ODCJcLUGvS2XvK4EuCJu69Kq8bT+iJRwdBPD3qQkqtY=";
 
   meta = {

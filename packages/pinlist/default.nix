@@ -12,7 +12,7 @@ pkgs: pkgs.buildGoModule (drv: {
   __structuredAttrs = true;
   strictDeps = true;
 
-  ldflags = [ "-s" "-w" ];
+  ldflags = [ "-s" ];
   vendorHash = "sha256-DJxWvd9ABBkxJxqFdr3C2GVUs2Hxmr9GhOBnVj+Ip6Q=";
 
   meta = {
