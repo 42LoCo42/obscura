@@ -44,7 +44,7 @@ A personal collection of unusual things
 |`solo1-cli`|`0.1.1`|Solo 1 library and CLI in Python|https://github.com/solokeys/solo1-cli|
 |`statsite`|`0.8.0-unstable-2019-10-22`|C implementation of statsd|https://github.com/statsite/statsite|
 |`vencloud`|`0.0.1`|Vencord API|https://github.com/Vencord/Vencloud|
-|`waybar-weather`|`0.3.0-unstable-2026-01-30`|A waybar weather module with automatic geolocation lookup|https://github.com/wneessen/waybar-weather|
+|`waybar-weather`|`0.3.1`|A waybar weather module with automatic geolocation lookup|https://github.com/wneessen/waybar-weather|
 |`wgslender`|`1.5.1`|A WGSL minifier, validator, linter, reflection, and LSP|https://github.com/HugoDaniel/wgslender|
 |`zfullfs`|`1.1.0`|Tiny FUSE filesystem that reports the total size & allocation of a ZFS pool|https://github.com/42LoCo42/zfullfs|
 |`zxing-cpp-tools`|`3.1.1`|zxing-cpp with example reader/writer binaries|https://github.com/zxing-cpp/zxing-cpp|

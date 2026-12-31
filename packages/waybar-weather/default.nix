@@ -1,12 +1,12 @@
 pkgs: pkgs.buildGo126Module (drv: {
   pname = "waybar-weather";
-  version = "0.3.0-unstable-2026-01-30";
+  version = "0.3.1";
 
   src = pkgs.fetchFromGitHub {
     owner = "wneessen";
     repo = drv.pname;
-    rev = "73d38c3ab34ac8ad55536606aa2d2309000a2e39";
-    hash = "sha256-Cgo5xbuMmgZhxNiYTJ859vANakMAlQxgfT9XdAaHglI=";
+    tag = "v${drv.version}";
+    hash = "sha256-OAqwl3GILTzYOk7pbREaLbDVhDPpbrrkrUfuSo5L3oY=";
   };
 
   __structuredAttrs = true;
@@ -14,7 +14,7 @@ pkgs: pkgs.buildGo126Module (drv: {
 
   subPackages = [ "cmd/${drv.pname}" ];
   ldflags = [ "-s" ];
-  vendorHash = "sha256-QdT0vKnCO+7DezbH8NUgPV18p6zmIMmLkK2XGWL8+3o=";
+  vendorHash = "sha256-4Ccz/l1hX/NplF+M6jzUEuu8U90x986XBVJ9qNFVGoA=";
 
   meta = {
     description = "A waybar weather module with automatic geolocation lookup";
